@@ -1,0 +1,386 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="Puur Clean | Professioneel Schoonmaakbedrijf Heule">
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">PC</div>
+      <div class="logo-words">
+        <span class="logo-name">Puur Clean</span>
+        <span class="logo-tag">Heule</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="#diensten">Diensten</a>
+      <a href="#over-ons">Over ons</a>
+      <a href="#werkwijze">Werkwijze</a>
+      <a href="#contact" class="btn btn-primary btn-sm">Offerte aanvragen</a>
+    </div>
+    <button class="mobile-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-bg">
+    <div class="hero-gradient"></div>
+    <div class="hero-pattern"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+  </div>
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Beschikbaar in Heule & 30 km errond
+      </div>
+      <h1>Puur schoon.<br/>Puur gemak.<br/><span class="highlight">Puur Clean.</span></h1>
+      <p class="hero-sub">Professionele schoonmaak voor kantoren, woningen, horeca, winkels en meer. Met 13+ jaar ervaring en milieuvriendelijke producten.</p>
+      <div class="hero-cta">
+        <a href="tel:0493963291" class="btn btn-primary btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          0493 96 32 91
+        </a>
+        <a href="#contact" class="btn btn-outline btn-lg">Gratis offerte aanvragen</a>
+      </div>
+    </div>
+    <div class="hero-cards">
+      <div class="hero-card">
+        <div class="hc-icon">🌿</div>
+        <div><strong>Milieuvriendelijk</strong><br/><span>Ecologische producten</span></div>
+      </div>
+      <div class="hero-card">
+        <div class="hc-icon">✨</div>
+        <div><strong>13+ jaar ervaring</strong><br/><span>Vakkundig & betrouwbaar</span></div>
+      </div>
+      <div class="hero-card">
+        <div class="hc-icon">📍</div>
+        <div><strong>Lokaal</strong><br/><span>30 km rond Heule</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- DIENSTEN -->
+<section id="diensten" class="section">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-label">🧹 Onze diensten</span>
+      <h2 class="section-title">Wat kunnen wij voor u doen?</h2>
+      <p class="section-subtitle">Van wekelijkse kantoorschoonmaak tot eenmalige oplevering — wij hebben de oplossing.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <div class="service-icon-wrap"><span>🏢</span></div>
+        <h3>Kantoren</h3>
+        <p>Periodieke schoonmaak van kantoorruimtes. Schone werkplekken voor productieve medewerkers.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon-wrap"><span>🏠</span></div>
+        <h3>Woningen</h3>
+        <p>Particuliere huishoudhulp op maat. Wekelijks, tweewekelijks of eenmalig — u kiest.</p>
+      </div>
+      <div class="service-card featured fade-up">
+        <div class="service-popular">Populair</div>
+        <div class="service-icon-wrap"><span>🔑</span></div>
+        <h3>Opleveringen</h3>
+        <p>Na verbouwing of verhuur? Wij maken uw pand instapklaar. Grondige schoonmaak van A tot Z.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon-wrap"><span>🏨</span></div>
+        <h3>Syndic & appartementen</h3>
+        <p>Gemeenschappelijke ruimtes van appartementsgebouwen: hallen, trappen, liften en garages.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon-wrap"><span>🍽️</span></div>
+        <h3>Horeca & winkels</h3>
+        <p>Restaurants, cafés, winkels en feestzalen. Hygiëne die uw klanten verwachten.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon-wrap"><span>🏖️</span></div>
+        <h3>Vakantiewoningen</h3>
+        <p>Schoonmaak tussen gasten door. Altijd een fris onthaal voor uw volgende bezoekers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OVER ONS -->
+<section id="over-ons" class="section section-alt">
+  <div class="container about-grid">
+    <div class="about-visual fade-up">
+      <div class="about-placeholder">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#8aac9e" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+        <p>Foto Serina & team</p>
+      </div>
+      <div class="about-floating-card">
+        <div class="afc-number">13+</div>
+        <div class="afc-text">Jaar ervaring<br/>in schoonmaak</div>
+      </div>
+    </div>
+    <div class="about-content fade-up">
+      <span class="section-label">👩‍💼 Ons verhaal</span>
+      <h2 class="section-title">Over Puur Clean</h2>
+      <p>Puur Clean is een professioneel schoonmaakbedrijf gevestigd in <strong>Heule</strong>, onder leiding van zaakvoerster <strong>Serina Van Daele</strong>.</p>
+      <p>Serina is al sinds <strong>2012</strong> actief in de schoonmaaksector en brengt meer dan 13 jaar ervaring mee. Met die expertise, gecombineerd met een passie voor netheid en oog voor detail, garandeert Puur Clean altijd een top resultaat.</p>
+      <p>We werken met <strong>milieuvriendelijke producten</strong> en richten ons op projecten binnen een straal van 30 km rond Heule — zo kunnen we altijd snel en flexibel inspelen op uw noden.</p>
+      <div class="about-values">
+        <div class="value"><span>🌿</span> Ecologische producten</div>
+        <div class="value"><span>👁️</span> Oog voor detail</div>
+        <div class="value"><span>🤝</span> Persoonlijke aanpak</div>
+        <div class="value"><span>⚡</span> Flexibel & snel</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WERKWIJZE -->
+<section id="werkwijze" class="section">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-label">📋 Hoe werkt het</span>
+      <h2 class="section-title">Onze werkwijze</h2>
+      <p class="section-subtitle">In 3 eenvoudige stappen naar een stralend schone ruimte.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step fade-up">
+        <div class="step-number">1</div>
+        <h4>Contact & bespreking</h4>
+        <p>Bel of mail ons. We bespreken uw wensen en plannen een vrijblijvende afspraak in.</p>
+      </div>
+      <div class="step-arrow fade-up">→</div>
+      <div class="step fade-up">
+        <div class="step-number">2</div>
+        <h4>Offerte op maat</h4>
+        <p>Na een kort bezoek ontvangt u een duidelijke offerte, volledig afgestemd op uw situatie.</p>
+      </div>
+      <div class="step-arrow fade-up">→</div>
+      <div class="step fade-up">
+        <div class="step-number">3</div>
+        <h4>Puur resultaat</h4>
+        <p>Wij maken uw ruimte niet alleen schoon, maar ook fris en uitnodigend. Gegarandeerd.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TYPES -->
+<section class="section section-alt">
+  <div class="container text-center">
+    <span class="section-label">🔄 Flexibel</span>
+    <h2 class="section-title">Periodiek of eenmalig</h2>
+    <p class="section-subtitle">Wij passen ons aan aan uw ritme en behoeften.</p>
+    <div class="types-grid">
+      <div class="type-card fade-up">
+        <div class="type-icon">🔁</div>
+        <h4>Periodieke schoonmaak</h4>
+        <p>Wekelijks, tweewekelijks of maandelijks. Een vast schema zodat u er geen omkijken naar heeft.</p>
+      </div>
+      <div class="type-card fade-up">
+        <div class="type-icon">1️⃣</div>
+        <h4>Eenmalige schoonmaak</h4>
+        <p>Grote schoonmaak, oplevering, verhuis of na een feest. Wij komen wanneer u ons nodig heeft.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contact" class="section cta-section">
+  <div class="container">
+    <div class="cta-card">
+      <div class="cta-content">
+        <span class="section-label" style="color: var(--accent);">📞 Contacteer ons</span>
+        <h2>Klaar voor een puur schone ruimte?</h2>
+        <p>Elk project is bespreekbaar. Neem vandaag nog contact op voor een vrijblijvende offerte.</p>
+        <div class="cta-buttons">
+          <a href="tel:0493963291" class="btn btn-primary btn-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            0493 96 32 91
+          </a>
+          <a href="mailto:Puurclean@hotmail.com" class="btn btn-outline btn-lg">✉️ Mail ons</a>
+        </div>
+      </div>
+      <div class="cta-info">
+        <div class="cta-info-item">
+          <div class="cta-info-icon">📍</div>
+          <div><strong>Adres</strong><p>Pastoor Dewittestraat 10<br/>8501 Heule</p></div>
+        </div>
+        <div class="cta-info-item">
+          <div class="cta-info-icon">📧</div>
+          <div><strong>Email</strong><p><a href="mailto:Puurclean@hotmail.com">Puurclean@hotmail.com</a></p></div>
+        </div>
+        <div class="cta-info-item">
+          <div class="cta-info-icon">📻</div>
+          <div><strong>Werkgebied</strong><p>30 km rond Heule (Kortrijk e.o.)</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-col">
+        <a href="#" class="footer-logo">
+          <div class="logo-mark logo-mark-accent">PC</div>
+          <div class="logo-words"><span class="logo-name">Puur Clean</span><span class="logo-tag">Puur schoon — Puur gemak</span></div>
+        </a>
+        <p class="footer-desc">Professioneel schoonmaakbedrijf in Heule. Kantoren, woningen, horeca en meer.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Diensten</h4>
+        <ul>
+          <li><a href="#diensten">Kantoren</a></li>
+          <li><a href="#diensten">Woningen</a></li>
+          <li><a href="#diensten">Opleveringen</a></li>
+          <li><a href="#diensten">Horeca & winkels</a></li>
+          <li><a href="#diensten">Vakantiewoningen</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:0493963291">📞 0493 96 32 91</a></li>
+          <li><a href="mailto:Puurclean@hotmail.com">✉️ Puurclean@hotmail.com</a></li>
+          <li>📍 Pastoor Dewittestraat 10, 8501 Heule</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Puur Clean</p>
+      <p class="demo-badge">⚡ Demo door <a href="https://fokuus.be" target="_blank">Fokuus</a></p>
+    </div>
+  </div>
+</footer>
+
+</Layout>
+
+<style>
+  /* NAV */
+  .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(255,255,255,0.7); backdrop-filter: blur(20px) saturate(1.6); border-bottom: 1px solid transparent; transition: all 0.3s; }
+  .nav-scrolled { background: rgba(255,255,255,0.95); border-bottom-color: var(--border); box-shadow: var(--shadow-sm); }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  .logo { display: flex; align-items: center; gap: 0.65rem; }
+  .logo-mark { width: 38px; height: 38px; border-radius: 10px; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-mid) 100%); color: #fff; font-weight: 800; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; }
+  .logo-mark-accent { background: linear-gradient(135deg, var(--accent-dark) 0%, var(--accent-hover) 100%); }
+  .logo-words { display: flex; flex-direction: column; }
+  .logo-name { font-weight: 700; font-size: 0.95rem; line-height: 1.2; }
+  .logo-tag { font-size: 0.72rem; color: var(--text-muted); font-weight: 500; }
+  .nav-links { display: flex; align-items: center; gap: 1.75rem; }
+  .nav-links a { font-size: 0.9rem; font-weight: 500; color: var(--text-light); transition: color 0.2s; }
+  .nav-links a:hover { color: var(--primary); }
+  .mobile-toggle { display: none; background: none; border: none; cursor: pointer; color: var(--text); }
+  @media (max-width: 768px) {
+    .mobile-toggle { display: block; }
+    .nav-links { display: none; flex-direction: column; position: absolute; top: 72px; left: 0; right: 0; background: rgba(255,255,255,0.98); backdrop-filter: blur(20px); padding: 1.5rem; box-shadow: var(--shadow-lg); gap: 1rem; border-radius: 0 0 16px 16px; }
+    .nav-links.open { display: flex; }
+  }
+
+  /* HERO */
+  .hero { position: relative; padding: 11rem 0 7rem; overflow: hidden; min-height: 85vh; display: flex; align-items: center; }
+  .hero-bg { position: absolute; inset: 0; }
+  .hero-gradient { position: absolute; inset: 0; background: linear-gradient(160deg, var(--primary) 0%, #0a3028 40%, var(--primary-mid) 100%); }
+  .hero-pattern { position: absolute; inset: 0; opacity: 0.03; background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.5) 1px, transparent 0); background-size: 40px 40px; }
+  .hero-orb { position: absolute; border-radius: 50%; filter: blur(80px); }
+  .hero-orb-1 { width: 500px; height: 500px; background: rgba(46,196,160,0.1); top: -10%; right: -5%; }
+  .hero-orb-2 { width: 400px; height: 400px; background: rgba(14,74,58,0.3); bottom: -15%; left: -10%; }
+  .hero-inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1.3fr 1fr; gap: 4rem; align-items: center; }
+  .hero-content { color: #fff; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.45rem 1.1rem; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); border-radius: 100px; font-size: 0.82rem; font-weight: 500; margin-bottom: 2rem; backdrop-filter: blur(4px); }
+  .badge-dot { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 8px rgba(74,222,128,0.5); animation: pulse 2s infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+  .hero h1 { font-size: 3.2rem; font-weight: 800; line-height: 1.12; margin-bottom: 1.5rem; letter-spacing: -0.03em; }
+  .highlight { background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  .hero-sub { font-size: 1.1rem; opacity: 0.8; max-width: 520px; margin-bottom: 2.5rem; line-height: 1.8; }
+  .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .hero-cards { display: flex; flex-direction: column; gap: 1rem; }
+  .hero-card { display: flex; align-items: center; gap: 1rem; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(8px); border-radius: 14px; padding: 1.1rem 1.4rem; color: #fff; transition: all 0.3s; }
+  .hero-card:hover { background: rgba(255,255,255,0.1); transform: translateX(4px); }
+  .hc-icon { font-size: 1.5rem; }
+  .hero-card strong { font-size: 0.95rem; display: block; margin-bottom: 0.1rem; }
+  .hero-card span { font-size: 0.82rem; opacity: 0.7; }
+  @media (max-width: 768px) { .hero { padding: 9rem 0 4rem; min-height: auto; } .hero-inner { grid-template-columns: 1fr; gap: 2.5rem; } .hero h1 { font-size: 2.2rem; } .hero-cards { flex-direction: row; flex-wrap: wrap; } .hero-card { flex: 1; min-width: 200px; } }
+
+  /* SERVICES */
+  .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+  .service-card { position: relative; background: #fff; padding: 2rem; border-radius: var(--radius); border: 1px solid var(--border); transition: all 0.3s; }
+  .service-card:hover { border-color: var(--accent-dark); box-shadow: var(--shadow-lg), var(--shadow-glow); transform: translateY(-4px); }
+  .service-card.featured { border-color: var(--accent-dark); background: linear-gradient(180deg, #f0fdf8 0%, #fff 100%); }
+  .service-popular { position: absolute; top: -10px; right: 20px; background: linear-gradient(135deg, var(--accent-dark) 0%, var(--accent-hover) 100%); color: #fff; font-size: 0.72rem; font-weight: 700; padding: 0.3rem 0.8rem; border-radius: 6px; text-transform: uppercase; letter-spacing: 0.03em; }
+  .service-icon-wrap { width: 52px; height: 52px; border-radius: 12px; background: var(--bg-alt); display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; font-size: 1.5rem; }
+  .service-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--primary); }
+  .service-card p { font-size: 0.9rem; color: var(--text-light); line-height: 1.7; }
+  @media (max-width: 768px) { .services-grid { grid-template-columns: 1fr; } }
+
+  /* ABOUT */
+  .about-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 5rem; align-items: center; }
+  .about-visual { position: relative; }
+  .about-placeholder { background: linear-gradient(135deg, #dff0ea 0%, #c8e0d6 100%); height: 420px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--text-muted); gap: 1rem; border-radius: var(--radius); }
+  .about-placeholder p { font-size: 0.9rem; font-weight: 500; }
+  .about-floating-card { position: absolute; bottom: -20px; right: -20px; background: #fff; border-radius: 14px; padding: 1.25rem 1.5rem; box-shadow: var(--shadow-lg); display: flex; align-items: center; gap: 1rem; border: 1px solid var(--border); }
+  .afc-number { font-size: 2.2rem; font-weight: 800; color: var(--accent-dark); line-height: 1; }
+  .afc-text { font-size: 0.82rem; color: var(--text-light); line-height: 1.4; font-weight: 500; }
+  .about-content p { color: var(--text-light); margin-bottom: 1rem; font-size: 1rem; }
+  .about-values { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 2rem; }
+  .value { display: flex; align-items: center; gap: 0.6rem; font-size: 0.92rem; font-weight: 600; color: var(--primary); padding: 0.7rem 1rem; background: var(--bg-alt); border-radius: 10px; }
+  .value span { font-size: 1.2rem; }
+  @media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; gap: 3rem; } .about-placeholder { height: 250px; } .about-floating-card { bottom: -15px; right: 10px; } }
+
+  /* STEPS */
+  .steps-grid { display: flex; align-items: center; justify-content: center; gap: 1.5rem; }
+  .step { flex: 1; max-width: 320px; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 2.5rem 2rem; text-align: center; transition: all 0.3s; }
+  .step:hover { border-color: var(--accent-dark); box-shadow: var(--shadow-md); }
+  .step-number { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-dark) 0%, var(--accent-hover) 100%); color: #fff; font-weight: 800; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.25rem; }
+  .step h4 { font-size: 1.05rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem; }
+  .step p { font-size: 0.9rem; color: var(--text-light); line-height: 1.7; }
+  .step-arrow { font-size: 1.5rem; color: var(--text-muted); font-weight: 300; }
+  @media (max-width: 768px) { .steps-grid { flex-direction: column; } .step-arrow { transform: rotate(90deg); } }
+
+  /* TYPES */
+  .types-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: 700px; margin: 0 auto; }
+  .type-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 2.5rem 2rem; text-align: center; transition: all 0.3s; }
+  .type-card:hover { border-color: var(--accent-dark); box-shadow: var(--shadow-md); transform: translateY(-2px); }
+  .type-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+  .type-card h4 { font-size: 1.1rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem; }
+  .type-card p { font-size: 0.9rem; color: var(--text-light); line-height: 1.7; }
+  @media (max-width: 768px) { .types-grid { grid-template-columns: 1fr; } }
+
+  /* CTA */
+  .cta-section { background: var(--bg-dark); padding: 6rem 0; }
+  .cta-card { display: grid; grid-template-columns: 1.3fr 1fr; gap: 4rem; background: linear-gradient(135deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0.02) 100%); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 3.5rem; color: #fff; }
+  .cta-content h2 { font-size: 2.2rem; font-weight: 800; margin-bottom: 0.75rem; letter-spacing: -0.03em; }
+  .cta-content > p { opacity: 0.7; font-size: 1.05rem; margin-bottom: 2rem; line-height: 1.7; }
+  .cta-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .cta-info { display: flex; flex-direction: column; gap: 1.5rem; justify-content: center; }
+  .cta-info-item { display: flex; gap: 1rem; align-items: flex-start; }
+  .cta-info-icon { font-size: 1.3rem; }
+  .cta-info-item strong { font-size: 0.9rem; display: block; margin-bottom: 0.15rem; }
+  .cta-info-item p { font-size: 0.85rem; opacity: 0.6; line-height: 1.5; }
+  .cta-info-item a { color: var(--accent); }
+  @media (max-width: 768px) { .cta-card { grid-template-columns: 1fr; gap: 2.5rem; padding: 2rem; } }
+
+  /* FOOTER */
+  .footer { background: var(--bg-dark); border-top: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.6); padding: 3.5rem 0 2rem; }
+  .footer-top { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+  .footer-logo { display: flex; align-items: center; gap: 0.65rem; margin-bottom: 1rem; }
+  .footer-logo .logo-name { color: #fff; }
+  .footer-logo .logo-tag { color: rgba(255,255,255,0.4); }
+  .footer-desc { font-size: 0.88rem; line-height: 1.7; max-width: 300px; }
+  .footer-col h4 { color: #fff; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 1rem; }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 0.5rem; font-size: 0.88rem; }
+  .footer-col ul li a { transition: color 0.2s; }
+  .footer-col ul li a:hover { color: var(--accent); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.06); padding-top: 1.5rem; display: flex; justify-content: space-between; font-size: 0.82rem; opacity: 0.5; }
+  .demo-badge { opacity: 1; }
+  .demo-badge a { color: var(--accent); font-weight: 600; }
+  @media (max-width: 768px) { .footer-top { grid-template-columns: 1fr; } .footer-bottom { flex-direction: column; gap: 0.5rem; } }
+</style>
